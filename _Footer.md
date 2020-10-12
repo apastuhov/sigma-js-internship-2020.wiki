@@ -1,3 +1,6 @@
 > # Frontend
-### Project structure : > > > > > > src> components > images > util
+### Project structure : * src: 
+                            * components
 
+                            * images
+                            * util
