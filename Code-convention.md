@@ -2,6 +2,7 @@
 * Use Prettier 
 * Use PascalCase for filenames  
     PostsList.jsx
+* Use Enums for status code
    
 * Alligments 
 <Foo
