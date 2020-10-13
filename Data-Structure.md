@@ -6,6 +6,7 @@
 * util
 > api.js
 * images
+* routes
 
 
 **Also another files**
