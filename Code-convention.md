@@ -43,4 +43,4 @@ let variableName = ""
 * Use tabs not spaces
     
 * For CSS className use kebab-case
-className = "class_name"
+className = "class-name"
