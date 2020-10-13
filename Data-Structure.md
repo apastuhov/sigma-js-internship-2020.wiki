@@ -1,6 +1,6 @@
 **src**
 * components 
-> pages : `>` index.tsx , index.scss
+> pages : `>` Index.tsx , Index.scss
 > 
 > shared
 * util
