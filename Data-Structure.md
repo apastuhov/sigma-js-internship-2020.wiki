@@ -2,7 +2,7 @@
 * components 
 > pages : `>` Index.tsx , Index.scss
 > 
-> shared
+> shared : `>` Index.tsx , Index.scss
 * util
 > api.js
 * images
