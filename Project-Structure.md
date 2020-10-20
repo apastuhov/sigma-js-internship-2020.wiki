@@ -13,3 +13,17 @@
 * .env(Save all secret keys and variables)
 * package-lock.json
 * package.json
+
+**Backend**
+* src
+> utils
+>
+> db `>` mongoose.ts
+>
+>models `>` users, posts
+> 
+>routes
+>
+>controllers
+>
+>
